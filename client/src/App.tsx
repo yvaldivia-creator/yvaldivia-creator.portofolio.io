@@ -15,8 +15,8 @@ import {
   X,
 } from "lucide-react";
 
-const certificateUrl = "/manus-storage/public/Yessenia_Certificado_Ciberseguridad_TheBridge_2026_6992218b.pdf";
-const cvUrl = "/manus-storage/public/CV_Yessenia_Valdivia(1)_39220c06.pdf";
+const certificateUrl = "/certificado-the-bridge.pdf";
+const cvUrl = "/cv-yessenia-valdivia.pdf";
 const profilePhoto = "/yessenia-profile.jfif";
 
 const navItems = [
